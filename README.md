@@ -2,8 +2,9 @@
 
 Welcome to what will hopefully become the standard Category Theory library for Agda.
 
-The current library release, v0.3.0, works with Agda-2.8.0 and stdlib-2.3.  The master
-branch should also work with same, but may contain various incompatibilities.
+The current library release, v0.3.0, works with Agda-2.8.0 and stdlib-2.3.  The
+master branch should also work with Agda 2.9.0 and stdlib-2.4.1, but may
+contain various incompatibilities.
 
 Note that this should be considered pre-beta software, and that backwards compability
 is not assured (although we don't intend to break things whimsically).
