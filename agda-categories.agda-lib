@@ -1,3 +1,3 @@
 name: agda-categories
-depend: standard-library-2.4.1
+depend: standard-library-2.4
 include: src/
