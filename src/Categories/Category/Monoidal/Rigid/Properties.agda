@@ -64,8 +64,6 @@ module Left (L : LeftRigid) where
           ; cupᵀ-η; cupᵀ-unique; dual-uniqueˡ; dual₁-cup; snakeˡ-wire
           ; snakeˡ-dual )
 
-  infix 4 [_⊗_]⁻¹
-
   [_⊗_]⁻¹ : Obj → Obj → Obj
   [ X ⊗ Y ]⁻¹ = Y ⁻¹ ⊗₀ X ⁻¹
 
